@@ -1,0 +1,6 @@
+[submodule "engine"]
+	path = engine
+	url = git@github.com:openstatemachine/engine.git
+[submodule "console"]
+	path = console
+	url = git@github.com:openstatemachine/console.git
