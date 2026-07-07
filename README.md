@@ -6,7 +6,7 @@ Meta repository for the [Open State Machine](https://openstatemachine.org) proje
 |-----------|------------|-------------|
 | [`engine/`](engine/) | [openstatemachine/engine](https://github.com/openstatemachine/engine) | Statum runtime and OSML language module (Java / Spring Boot) |
 | [`console/`](console/) | [openstatemachine/console](https://github.com/openstatemachine/console) | Web UI and shared graph kit (React / Vite) |
-| [`site/`](site/) | [openstatemachine/site](https://github.com/openstatemachine/site) | Private Astro site for openstatemachine.org |
+| [`website/`](website/) | [openstatemachine/site](https://github.com/openstatemachine/site) | Private Astro site for openstatemachine.org |
 
 ## Clone
 
@@ -21,7 +21,7 @@ If you already cloned without submodules:
 git submodule update --init --recursive
 ```
 
-The `site` submodule is **private** — you need access to the `openstatemachine` GitHub org to clone it.
+The `website` submodule is **private** — you need access to the `openstatemachine` GitHub org to clone it.
 
 ## Update submodules
 
@@ -58,10 +58,10 @@ npm run dev
 
 Console at `http://localhost:5173` (proxies `/api` to the engine).
 
-Terminal 3 — site (optional):
+Terminal 3 — website (optional):
 
 ```bash
-cd site
+cd website
 npm install
 npm run dev
 ```
@@ -72,7 +72,7 @@ See each submodule's README for Docker, tests, and deployment:
 
 - [engine/README.md](engine/README.md)
 - [console/README.md](console/README.md)
-- [site/README.md](site/README.md)
+- [website/README.md](website/README.md)
 
 ## License
 

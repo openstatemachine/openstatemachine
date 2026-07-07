@@ -4,6 +4,6 @@
 [submodule "console"]
 	path = console
 	url = git@github.com:openstatemachine/console.git
-[submodule "site"]
-	path = site
+[submodule "website"]
+	path = website
 	url = git@github.com:openstatemachine/site.git
