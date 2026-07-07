@@ -6,4 +6,4 @@
 	url = git@github.com:openstatemachine/console.git
 [submodule "website"]
 	path = website
-	url = git@github.com:openstatemachine/site.git
+	url = git@github.com:openstatemachine/website.git
