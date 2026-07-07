@@ -6,6 +6,7 @@ Meta repository for the [Open State Machine](https://openstatemachine.org) proje
 |-----------|------------|-------------|
 | [`engine/`](engine/) | [openstatemachine/engine](https://github.com/openstatemachine/engine) | Statum runtime and OSML language module (Java / Spring Boot) |
 | [`console/`](console/) | [openstatemachine/console](https://github.com/openstatemachine/console) | Web UI and shared graph kit (React / Vite) |
+| [`osml-validator/`](osml-validator/) | [openstatemachine/osml-validator](https://github.com/openstatemachine/osml-validator) | OSML JSON Schema + semantic validation (TypeScript, engine parity) |
 | [`website/`](website/) | [openstatemachine/website](https://github.com/openstatemachine/website) | Private Astro site for openstatemachine.org |
 
 ## Clone

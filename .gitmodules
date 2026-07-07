@@ -7,3 +7,6 @@
 [submodule "website"]
 	path = website
 	url = git@github.com:openstatemachine/website.git
+[submodule "osml-validator"]
+	path = osml-validator
+	url = git@github.com:openstatemachine/osml-validator.git
