@@ -1,11 +1,12 @@
 # Open State Machine
 
-Meta repository for the [Open State Machine](https://openstatemachine.org) project. It pins the Statum engine and Statum Console as git submodules so you can work on the full stack from one checkout.
+Meta repository for the [Open State Machine](https://openstatemachine.org) project. It pins the Statum engine, Statum Console, and marketing site as git submodules so you can work on the full stack from one checkout.
 
 | Submodule | Repository | Description |
 |-----------|------------|-------------|
 | [`engine/`](engine/) | [openstatemachine/engine](https://github.com/openstatemachine/engine) | Statum runtime and OSML language module (Java / Spring Boot) |
-| [`console/`](console/) | [openstatemachine/console](https://github.com/openstatemachine/console) | Web UI, shared graph kit, and marketing site (React / Vite) |
+| [`console/`](console/) | [openstatemachine/console](https://github.com/openstatemachine/console) | Web UI and shared graph kit (React / Vite) |
+| [`site/`](site/) | [openstatemachine/site](https://github.com/openstatemachine/site) | Private Astro site for openstatemachine.org |
 
 ## Clone
 
@@ -19,6 +20,8 @@ If you already cloned without submodules:
 ```bash
 git submodule update --init --recursive
 ```
+
+The `site` submodule is **private** — you need access to the `openstatemachine` GitHub org to clone it.
 
 ## Update submodules
 
@@ -55,10 +58,21 @@ npm run dev
 
 Console at `http://localhost:5173` (proxies `/api` to the engine).
 
+Terminal 3 — site (optional):
+
+```bash
+cd site
+npm install
+npm run dev
+```
+
+Site at `http://localhost:4321`.
+
 See each submodule's README for Docker, tests, and deployment:
 
 - [engine/README.md](engine/README.md)
 - [console/README.md](console/README.md)
+- [site/README.md](site/README.md)
 
 ## License
 
